@@ -1,13 +1,15 @@
 MATRIX Metabolomics BaseCamp
 
+Welcome! The following instructions will help 
+
 ## Requisite software
 
 ### R
 
 * Install the latest version of [R](https://utstat.toronto.edu/cran/) (through University of Toronto mirror)
-    * Download link for [Linux](https://utstat.toronto.edu/cran/bin/linux/)
-    * Download link for [MAC OS X](https://utstat.toronto.edu/cran/bin/macosx/)
-    * Download link for [Windows](https://utstat.toronto.edu/cran/bin/windows/)
+    * Download link for [Linux (find your right distro)](https://utstat.toronto.edu/cran/bin/linux/)
+    * Download link for [MAC OS X version R-4.0.3](https://utstat.toronto.edu/cran/bin/macosx/R-4.0.3.pkg)
+    * Download link for [Windows R-4.0.3](https://utstat.toronto.edu/cran/bin/windows/base/R-4.0.3-win.exe)
 * Follow the instructions to install R on your computer
 
 ### RStudio
@@ -15,6 +17,9 @@ MATRIX Metabolomics BaseCamp
     * Download link for [Linux/Ubuntu 16](https://download1.rstudio.org/desktop/xenial/amd64/rstudio-1.3.1093-amd64.deb)
     * Download link for [MAC OS X](https://download1.rstudio.org/desktop/macos/RStudio-1.3.1093.dmg)
     * Download link for [Windows](https://download1.rstudio.org/desktop/windows/RStudio-1.3.1093.exe)
+
+![](https://lh3.googleusercontent.com/proxy/57Bgi43PXShkcsNsnFxxU_Trhxts7lzOQtU4n1OaKRynJ24pJ8KtvhNSF5VDczEulLiSahfWT-SMcoM7F364Dr3ur8xi-TW9RZA)
+
 
 * Download the latest batl_X.XX.X.tar.gz 
 
