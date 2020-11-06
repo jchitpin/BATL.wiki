@@ -28,14 +28,20 @@ Let's begin by installing the 3 big software packages needed for BATL to work on
 
 ## A primer on using RStudio
 
-![Test](https://hbs-rcs.github.io/R_Intro-gapminder/fig/rstudio_ide_3panel.png)
+You should see something similar to the image below when you open RStudio for the first time.
 
-![](https://lh3.googleusercontent.com/proxy/57Bgi43PXShkcsNsnFxxU_Trhxts7lzOQtU4n1OaKRynJ24pJ8KtvhNSF5VDczEulLiSahfWT-SMcoM7F364Dr3ur8xi-TW9RZA)
+![https://hbs-rcs.github.io/R_Intro-gapminder/rstudio-ide/](https://hbs-rcs.github.io/R_Intro-gapminder/fig/rstudio_ide_3panel.png)
+
+1. The left pane is the *interactive console* where you can run code.
+2. The upper right pane is the *environment* and *history* which keeps track of the variables and codes submitted to the console
+3. The lower right pane shows you many things not limited to the files in the current working directory on your computer and plots
+
+Code is often saved into a *script* which is a file containing your codes which can be run all at once. Try the shortcut `Ctrl+Shift+N` or going to `File -> New File -> R Script`. You'll see the left pane will split into an upper script pane and a lower console pane.
+
+![https://hbs-rcs.github.io/R_Intro-gapminder/rstudio-ide/](https://hbs-rcs.github.io/R_Intro-gapminder/fig/rstudio_ide_4panel.png)
 
 
-* Download the latest batl_X.XX.X.tar.gz 
 
-* (Optional:) Install [RStudio](https://rstudio.com/)
 * In the R/RStudio console:
   * ``install.packages("/path_to_file/batl_X.XX.X.tar.gz", repos = NULL, type="source", dependencies = TRUE)``
   * If installation fails, install the package dependencies manually
