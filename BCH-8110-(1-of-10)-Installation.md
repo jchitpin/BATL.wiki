@@ -61,4 +61,8 @@ Now, the BATL package needs to be installed. Once again, there are two ways to d
 
 ![gui_install_batl](https://user-images.githubusercontent.com/28490322/98385220-bdc66100-201c-11eb-91b8-a5a50105cf0d.png)
 
+A successful installation will look something like this:
+
+![gui_install_check](https://user-images.githubusercontent.com/28490322/99089389-3ee0a380-259b-11eb-9917-08d26bce64e7.png)
+
 If installation fails, read the red error messages and check if you have correctly installed the package dependencies. Reach out for help if needed :)
